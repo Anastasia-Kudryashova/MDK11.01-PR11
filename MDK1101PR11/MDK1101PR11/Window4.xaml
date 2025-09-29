@@ -1,0 +1,21 @@
+﻿<Window x:Class="MDK1101PR11.Window4"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:MDK1101PR11"
+        mc:Ignorable="d"
+        Title="Тренировка" Height="450" Width="800" Loaded="Window_Loaded">
+    <Grid>
+        <DataGrid x:Name="dataGrid1" AutoGenerateColumns="False">
+            <DataGrid.Columns>
+                <DataGridTextColumn Header="Код тренировки" Binding="{Binding ID_TRENIROVKI}"/>
+                <DataGridTextColumn Header="Дата тренировки" Binding="{Binding DATE_TRENIROVKI}"/>
+                <DataGridTextColumn Header="Время тренировки" Binding="{Binding TIME_TRENIROVKI}"/>
+                <DataGridTextColumn Header="Код тренера" Binding="{Binding ID_TRENERA}"/>
+                <DataGridTextColumn Header="Код клиента" Binding="{Binding ID_KLIENTA}"/>
+                <DataGridTextColumn Header="Код зала" Binding="{Binding ID_ZALA}"/>
+            </DataGrid.Columns>
+        </DataGrid>
+    </Grid>
+</Window>
